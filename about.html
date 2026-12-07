@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About - Dope Eats</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--card:#fff;--ink:#2a2420;--mut:#6b625b;--g:#2a2420;--cof:#a87b2e;--pk:#f8d6dc;--ln:#2a2420;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media not all{:root:not([data-theme="light"]){--bg:#13241a;--card:#1c3326;--ink:#e4f0e0;--mut:#a3bba9;--g:#7fc08f;--cof:#d2a07e;--pk:#e8b3a1;--ln:#cfe3d2}}
+:root[data-theme="dark"]{--bg:#13241a;--card:#1c3326;--ink:#e4f0e0;--mut:#a3bba9;--g:#7fc08f;--cof:#d2a07e;--pk:#e8b3a1;--ln:#cfe3d2}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.logo{font:800 24px Fraunces,Georgia,serif;cursor:pointer;background:none;border:0;color:var(--ink);padding:0}
+.hb{display:flex;gap:8px}
+.btn{border:2px solid var(--ln);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:700 14px Nunito,sans-serif;cursor:pointer}
+.btn.pri{background:var(--g);color:#fff;border-color:var(--g)}
+.btn:focus-visible,a:focus-visible,.hot:focus-visible{outline:3px solid var(--cof);outline-offset:2px}
+main{max-width:980px;margin:0 auto;padding:0 18px 24px}.ft{max-width:980px;margin:0 auto;padding:0 18px 90px;text-align:center;font-size:11px;line-height:1.6;color:var(--mut)}.ft a{color:var(--mut)}
+.pg{display:none}.pg.on,.pg:target{display:block}html:has(.pg:target) #home:not(:target){display:none}
+.hero p{color:var(--mut);margin:4px 0 10px}
+.sk{width:100%;max-width:640px;display:block;margin:0 auto}
+.sk *{stroke:var(--ln);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.sk .f{fill:var(--card)}.sk .gl{fill:#cfe6ee;fill-opacity:.3}.sk .wd{fill:#c99a62}.sk .dk{fill:#8a5a3c}.sk .lf{fill:#5f9e5a;fill-opacity:.75}.sk .lf2{fill:#8cc080;fill-opacity:.8}.sk .sun{fill:#ffd45c;fill-opacity:.28;stroke:none;pointer-events:none}.sk .th{stroke-width:1.2}.sk .pk{fill:var(--pk)}.sk .gr{fill:#6fa86a;fill-opacity:.7}
+.sk text{font:700 13px Nunito,sans-serif;fill:var(--ink);stroke:none}
+.hot{cursor:pointer}.hot .tag{opacity:1}.hot:hover .tag,.hot:focus .tag{opacity:1}
+.hot:hover .f,.hot:focus .f{fill:var(--pk)}
+.hint{text-align:center;color:var(--mut);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+h2{font-size:32px;margin:10px 0 6px}
+.lead{color:var(--mut);max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:16px 0}
+.it{background:var(--card);border:2px solid var(--ln);border-radius:18px 18px 28px 18px;overflow:hidden;display:flex;flex-direction:column}
+.im{height:150px;display:grid;place-items:center;font-size:54px;background:var(--pk);position:relative;overflow:hidden}.ph{font:italic 600 14px Fraunces,serif;color:var(--mut);text-align:center;padding:0 12px}.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));background:var(--g);color:#fff;border-radius:16px;padding:14px 18px;display:none;justify-content:space-between;align-items:center;z-index:8;cursor:pointer;max-width:600px;margin:0 auto;font-weight:700}.ci b{white-space:nowrap}
+.it:nth-child(3n+2) .im{background:#e3efe6}
+.it:nth-child(3n) .im{background:#f6ead2}.pg>h2::before{content:"";display:block;height:22px;margin-bottom:14px;background:repeating-linear-gradient(90deg,var(--pk) 0 24px,#fff 24px 48px);border:2px solid var(--ln);border-radius:4px 4px 50% 50%/4px 4px 14px 14px}.box a{text-decoration:underline;text-underline-offset:3px}.box{border-radius:18px 18px 28px 18px;box-shadow:4px 4px 0 var(--pk)}h2{font-size:30px}
+.bd{padding:12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.bd h3{font-size:18px}.bd p{margin:0;color:var(--mut);font-size:14px;flex:1}
+.pr{display:flex;justify-content:space-between;align-items:center;margin-top:8px}.pr b{font-size:17px}
+.tabs{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}.tabs .btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.box{background:var(--card);border:2px solid var(--ln);border-radius:20px;padding:18px;margin:14px 0;max-width:620px}
+.box p{margin:4px 0}
+.ov{position:fixed;inset:0;background:#0007;display:none;z-index:9}.ov.on{display:block}
+.pn{position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);background:var(--card);border-left:2px solid var(--ln);padding:calc(20px + env(safe-area-inset-top,0px)) 18px 20px;transform:translateX(100%);transition:transform .25s;z-index:10;overflow:auto}
+.pn.on{transform:none}
+.pn h3{margin-bottom:10px}
+.nv{text-decoration:none;display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px dashed var(--ln);padding:14px 4px;font:700 18px Fraunces,serif;color:var(--ink);cursor:pointer}
+.nv:hover{color:var(--g)}
+.ci{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--ln);font-size:14px}
+.q{display:flex;gap:6px;align-items:center}.q button{width:26px;height:26px;border-radius:50%;border:2px solid var(--ln);background:none;color:var(--ink);cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin:14px 0}
+.ok{background:var(--g);color:#fff;border-radius:12px;padding:10px;margin-top:10px;display:none}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.toast.on{opacity:1}.fm label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}.fm input,.fm select,.fm textarea{width:100%;border:2px solid var(--ln);border-radius:12px;padding:10px 12px;font:16px Nunito,sans-serif;background:var(--card);color:var(--ink)}.fm textarea{min-height:90px;resize:vertical}.fm input:focus-visible,.fm select:focus-visible,.fm textarea:focus-visible{outline:3px solid var(--cof);outline-offset:2px}.er{color:#b3261e;font-size:14px;min-height:20px;margin:8px 0 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body data-page="about">
+<header><button class="logo" onclick="go('home')">Dope Eats</button>
+<div class="hb"><button class="btn" onclick="cartOpen()" aria-label="Open cart">Cart (<span id="cc">0</span>)</button><button class="btn pri" onclick="menuOpen()" aria-label="Open menu">Menu ☰</button></div></header>
+
+<main>
+<section class="pg on" id="about"><h2>About Dope Eats</h2>
+<p class="lead">A small glass-house pâtisserie with a coffee bar, four tables and a bakery counter. We make sweet and savoury bakes, open sandwiches, pastas and tacos fresh every day. Eat in, take away or order online — and we cater private parties with grazing tables. Run by Nidhi Goyal.</p>
+<div class="grid"><div class="box"><h3>Café</h3><p>Four tables, one barista, hot &amp; cold coffee.</p></div><div class="box"><h3>Bakery</h3><p>Croissants, French toast and savoury bakes.</p></div><div class="box"><h3>Parties</h3><p>Grazing tables for 10 to 50 guests.</p></div></div></section>
+</main>
+<footer class="ft">Dope Eats &middot; Behind Goyal Steel, Chopda Para, Ring Road, Ambikapur 497001 &middot; <a href="tel:+918660351420">+91 86603 51420</a> &middot; Instagram @dope_eats</footer>
+
+<div class="bar" id="bar" onclick="toCheckout()"><span id="bn"></span><span>View cart &rarr;</span></div>
+<div class="ov" id="ov" onclick="closeAll()"></div>
+<aside class="pn" id="menu" aria-label="Site menu"><h3>Menu</h3>
+<a class="nv" href="about.html">About</a><a class="nv" href="order.html">Delicacies to order</a><a class="nv" href="grazing.html">Book your grazing table</a><a class="nv" href="address.html">Address</a><a class="nv" href="contact.html">Contact</a></aside>
+<aside class="pn" id="cart" aria-label="Cart"><h3>Your cart</h3><div id="cl"></div><div class="tot"><span>Total</span><span id="ct">₹0</span></div>
+<button class="btn pri" style="width:100%" onclick="toCheckout()">Checkout</button><div class="ok" id="ok">Order received! We'll confirm by phone shortly.</div></aside>
+<div class="toast" id="ts"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const E=[
+["Open sandwich","🥪","Toasted sourdough, seasonal toppings",260,"Savoury"],
+["Avocado toast","🥑","Smashed avocado, chilli flakes, lime",290,"Savoury"],
+["Mushroom toast","🍄","Garlic butter mushrooms on sourdough",280,"Savoury"],
+["Ravioli pasta","🍝","Stuffed ravioli, creamy herb sauce",340,"Savoury"],
+["Ragi paneer chickpea tacos","🌮","Ragi shells, paneer, spiced chickpeas",320,"Savoury"],
+["Croissant","🥐","Buttery, flaky, baked each morning",150,"Sweet"],
+["French toast","🍞","Brioche, maple, berries",270,"Sweet"],
+["Espresso","☕","Single or double shot (hot)",120,"Coffee"],
+["Cappuccino","☕","Silky milk foam (hot)",160,"Coffee"],
+["Latte","🥛","Smooth and milky (hot)",170,"Coffee"],
+["Iced latte","🧊","Espresso over cold milk",190,"Coffee"],
+["Cold brew","🥤","Steeped 18 hours, served over ice",200,"Coffee"]];
+const G=[
+["Mini grazing table","🧀","Serves up to 10 · cheese, fruit, dips, bakes",4500],
+["Classic grazing table","🍇","Serves up to 25 · full spread with sweet &amp; savoury",9500],
+["Grand party table","🎉","Serves up to 50 · styled setup &amp; florals",17500],
+["Coffee &amp; bakes station","☕","Barista on site for 2 hours, up to 30 cups",6000]];
+const $=i=>document.getElementById(i)||{style:{},classList:{add(){},remove(){},toggle(){}},addEventListener(){},set innerHTML(v){},set textContent(v){},set href(v){}};let cart={},cat="All",cur='home',ot='Delivery',oid='';try{cart=JSON.parse(localStorage.getItem('de_cart')||'{}')||{}}catch(e){}const slug=n=>n.replace(/&amp;/g,'and').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const card=(id,e,n,d,p)=>`<div class="it"><div class="im"><span aria-hidden="true">${e}</span><img src="images/${slug(n)}.jpg" alt="${n}" loading="lazy" onerror="this.remove()"></div><div class="bd"><h3>${n}</h3><p>${d}</p><div class="pr"><b>₹${p}</b><button class="btn pri" onclick="add('${id}')">Add to cart</button></div></div></div>`;
+function drawO(){const c=["All","Savoury","Sweet","Coffee"];
+$('otabs').innerHTML=c.map(x=>`<button class="btn" aria-pressed="${x==cat}" onclick="cat='${x}';drawO()">${x}</button>`).join('');
+$('og').innerHTML=E.map((x,i)=>(cat=="All"||x[4]==cat)?card('e'+i,x[1],x[0],x[2],x[3]):'').join('')}
+$('gg').innerHTML=G.map((x,i)=>card('g'+i,x[1],x[0],x[2],x[3])).join('');drawO();
+const get=id=>id[0]=='e'?E[id.slice(1)]:G[id.slice(1)];
+const price=id=>id[0]=='e'?get(id)[3]:get(id)[3];
+function add(id){cart[id]=(cart[id]||0)+1;draw();toast(get(id)[0].replace(/&amp;/g,'&')+' added')}
+function chg(id,d){cart[id]+=d;if(cart[id]<1)delete cart[id];draw()}
+function draw(){let t=0,n=0,h='';for(const id in cart){const q=cart[id],p=price(id);t+=p*q;n+=q;h+=`<div class="ci"><span>${get(id)[0]}<br>₹${p}</span><span class="q"><button onclick="chg('${id}',-1)" aria-label="Less">−</button>${q}<button onclick="chg('${id}',1)" aria-label="More">+</button></span></div>`}
+$('cl').innerHTML=h||'<p>Your cart is empty.</p>';$('ct').textContent='₹'+t;$('cc').textContent=n;$('ok').style.display='none';try{localStorage.setItem('de_cart',JSON.stringify(cart))}catch(e){}bar()}
+const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0),sub=()=>Object.keys(cart).reduce((t,i)=>t+price(i)*cart[i],0),fee=()=>ot=='Delivery'?30:0;
+function bar(){const n=cnt(),b=$('bar');b.style.display=n&&cur!='checkout'&&cur!='payment'?'flex':'none';$('bn').textContent=n+(n>1?' items':' item')+' \u00b7 \u20b9'+sub()}
+function toCheckout(){if(!cnt()){toast('Add something first');return}closeAll();go('checkout')}
+function setOt(t){ot=t;drawCk()}
+function drawCk(){$('ci2').innerHTML=Object.keys(cart).map(id=>`<div class="ci"><span>${get(id)[0]}<br>\u20b9${price(id)} each</span><span class="q"><button onclick="chg('${id}',-1);drawCk()" aria-label="Less">\u2212</button>${cart[id]}<button onclick="chg('${id}',1);drawCk()" aria-label="More">+</button></span><b>\u20b9${price(id)*cart[id]}</b></div>`).join('')||'<p>Your cart is empty. <a href="order.html">Browse the menu</a></p>';
+$('ots').innerHTML=['Delivery','Pickup','Dine in'].map(t=>`<button class="btn" aria-pressed="${t==ot}" onclick="setOt('${t}')">${t}</button>`).join('');
+$('adr').style.display=ot=='Delivery'?'block':'none';
+const r=(a,b,x)=>`<div class="tot" style="${x?'':'font-size:15px;font-weight:400'}"><span>${a}</span><span>\u20b9${b}</span></div>`;
+$('bill').innerHTML=r('Item total',sub())+r('Delivery fee',fee())+r('To pay',sub()+fee(),1)}
+function toPay(){const v=i=>$(i).value.trim(),e=$('er2');if(!cnt()){e.textContent='Your cart is empty.';return}
+if(!v('cn')||!/^[+0-9 ()-]{7,16}$/.test(v('cp'))){e.textContent='Please enter your name and a valid phone number.';return}
+if(ot=='Delivery'&&!v('ca')){e.textContent='Please enter your delivery address.';return}
+e.textContent='';oid='DE'+Date.now().toString().slice(-6);try{sessionStorage.setItem('de_ord',JSON.stringify({oid,ot,cn:v('cn'),cp:v('cp'),ca:v('ca'),cl:v('cl'),cx:v('cx')}))}catch(x){}go('payment')}
+function initPay(){let o=null;try{o=JSON.parse(sessionStorage.getItem('de_ord'))}catch(x){}
+if(!o||!cnt()){location.replace('checkout.html');return}
+ot=o.ot;oid=o.oid;const T=sub()+fee();$('pt').textContent='₹'+T;$('po').textContent='Order '+oid;
+const u=`upi://pay?pa=9479088308@ybl&pn=${encodeURIComponent('Dope Eats')}&am=${T}&cu=INR&tn=${encodeURIComponent('Dope Eats '+oid)}`;
+$('upl').href=u;const q=$('qr');q.innerHTML='';if(window.QRCode)new QRCode(q,{text:u,width:170,height:170})}
+function copyUpi(){try{navigator.clipboard.writeText('9479088308@ybl');toast('UPI ID copied')}catch(x){toast('UPI ID: 9479088308@ybl')}}
+function confirmPay(){let o={};try{o=JSON.parse(sessionStorage.getItem('de_ord'))||{}}catch(x){}const v=i=>o[i]||'',t=$('tx').value.trim();if(t.length<6){$('er3').textContent='Please enter the UPI transaction ID (at least 6 characters).';return}
+$('er3').textContent='';const T=sub()+fee(),items=Object.keys(cart).map(id=>`${cart[id]} x ${get(id)[0].replace(/&amp;/g,'&')} (Rs ${price(id)*cart[id]})`).join('\n');
+const m=`New order ${oid}\n${items}\nType: ${ot}\nTotal: Rs ${T} (UPI ref ${t})\nName: ${v('cn')}, Phone: ${v('cp')}`+(ot=='Delivery'?`\nAddress: ${v('ca')}${v('cl')?', '+v('cl'):''}`:'')+(v('cx')?`\nNote: ${v('cx')}`:'');
+const a=document.createElement('a');a.href='https://wa.me/918660351420?text='+encodeURIComponent(m);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+$('pay1').style.display='none';$('pay2').style.display='block';$('oc').textContent=oid;cart={};oid='';try{sessionStorage.removeItem('de_ord')}catch(x){}draw()}
+function toast(m){const t=$('ts');t.textContent=m;t.classList.add('on');clearTimeout(t.h);t.h=setTimeout(()=>t.classList.remove('on'),1400)}
+const PG={'home': 'index.html', 'about': 'about.html', 'order': 'order.html', 'graze': 'grazing.html', 'address': 'address.html', 'contact': 'contact.html', 'checkout': 'checkout.html', 'payment': 'payment.html'};
+function go(p){location.href=PG[p]||'index.html'}
+function k(e,p){if(e.key=='Enter'||e.key==' '){e.preventDefault();go(p)}}
+function closeAll(){['menu','cart','ov'].forEach(i=>$(i).classList.remove('on'))}
+function menuOpen(){closeAll();$('menu').classList.add('on');$('ov').classList.add('on')}
+function cartOpen(){closeAll();$('cart').classList.add('on');$('ov').classList.add('on')}
+function sendEnq(){const v=i=>$(i).value.trim(),n=v('fn'),p=v('fp'),m=v('fm'),d=v('fd');
+if(!n||!m){$('er').textContent='Please enter your name and a message.';return}
+if(p&&!/^[+0-9 ()-]{7,16}$/.test(p)){$('er').textContent='Please enter a valid phone number.';return}
+$('er').textContent='';const t=`Hi Dope Eats, I am ${n}${p?' ('+p+')':''}.\nEnquiry: ${$('ft').value}.${d?'\nDate: '+d+'.':''}\n${m}`;
+const a=$('wa');a.href='https://wa.me/918660351420?text='+encodeURIComponent(t);a.click();toast('Opening WhatsApp')}
+draw();
+(()=>{let h='';for(let i=0;i<12;i++){const x=58+i*23.67;h+=`<path class="${i%2?'f':'pk'}" d="M${x} 114h23.67v14q-11.8 12-23.67 0z"/>`}$('aw').innerHTML=h})();
+cur=document.body.dataset.page;if(cur=='checkout')drawCk();if(cur=='payment')initPay();bar();
+</script></body></html>
